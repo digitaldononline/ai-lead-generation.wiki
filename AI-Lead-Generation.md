@@ -41,7 +41,7 @@ Step-by-Step Implementation Guide
 
 Step 1: Define Your Ideal Customer and a Clear Offer
 
-State who you serve, the problem that you solve, and what action should be taken by your visitors, for example, [making an appointment](https://digitaldon.online/services/), getting a quote, or downloading a guide. Having an exact goal will make all subsequent decisions easy.
+State who you serve, the problem that you solve, and what action should be taken by your visitors, for example, making an appointment, getting a quote, or downloading a guide. Having an exact goal will make all subsequent decisions easy.
 
 Step 2: Set Up Accurate Tracking
 
